@@ -14,4 +14,4 @@ python3 -BS check.py &&
 python3 -BS stale.py
 ```
 
-AI-assisted research preprint. Internal verification only. See the repository license for reuse.
+Research preprint. Internal verification only. See the repository license for reuse.
