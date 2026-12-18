@@ -2,7 +2,7 @@
 
 Steven Hou · December 18, 2026 · Counting proof
 
-For a bottom row of length r, a search through middle length ⌊(5r + 4)/3⌋ decides whether losing positions continue forever.
+In three-row Chomp, a search up to q = ⌊(5r+4)/3⌋ decides whether the losing positions with bottom row r ever stop.
 
 [Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/chomp) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
 
