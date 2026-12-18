@@ -1,0 +1,5 @@
+two-phase circuits and seeds 74898 max transient 8 max period 6
+boards compared against direct minimax 8007
+three-row boards vs direct play 26234
+stale starts checked by width through 512 count 212
+joint two-column cycle through 240 live 99 stale 141 period-two rows [120]
